@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/caaparser?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [record] (required) - The CAA record string to parse
+/// * [record] (required) - The CAA record string to parse. A full record set, such as dig output with one record per line, is accepted; the top-level fields describe the first record and records/policy cover all of them
 class CaaparserClient {
   final String apiKey;
   final String baseUrl;

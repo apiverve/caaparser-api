@@ -85,7 +85,7 @@ class CaaparserData {
 class CaaparserDataParsed {
   String? domain;
   num? ttl;
-  String? class;
+  String? classValue;
   num? flags;
   String? tag;
   String? value;
@@ -93,7 +93,7 @@ class CaaparserDataParsed {
   CaaparserDataParsed({
     this.domain,
     this.ttl,
-    this.class,
+    this.classValue,
     this.flags,
     this.tag,
     this.value,
@@ -102,7 +102,7 @@ class CaaparserDataParsed {
   factory CaaparserDataParsed.fromJson(Map<String, dynamic> json) => CaaparserDataParsed(
       domain: json['domain'],
       ttl: json['ttl'],
-      class: json['class'],
+      classValue: json['class'],
       flags: json['flags'],
       tag: json['tag'],
       value: json['value'],
