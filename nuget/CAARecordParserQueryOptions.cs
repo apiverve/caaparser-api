@@ -11,7 +11,7 @@ namespace APIVerve.API.CAARecordParser
     public class CAARecordParserQueryOptions
     {
         /// <summary>
-        /// The CAA record string to parse
+        /// The CAA record string to parse. A full record set, such as dig output with one record per line, is accepted; the top-level fields describe the first record and records/policy cover all of them
         /// </summary>
         [JsonProperty("record")]
         public string Record { get; set; }
